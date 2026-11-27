@@ -26,11 +26,6 @@
 
 The statistical target is the **familywise error rate (FWER)**: the probability that *at least one* relation reported for a sample is incorrect. PhyloID controls this risk in finite samples under exchangeability between the target and the declared calibration simulator. The guarantee applies to a fixed, data-only candidate-tree generator, including truncated pools obtained by stochastic tree search; the true tree need not be present in the pool.
 
-This repository accompanies the manuscript:
-
-> **Familywise Error Control for Mutation Order in Single-Cell Tumor Phylogenies, with Application to Myeloid Malignancies**  
-> Jili Xu · Manuscript
-
 ### What PhyloID offers
 
 | Capability | Description |
