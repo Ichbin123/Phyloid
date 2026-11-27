@@ -1,0 +1,13 @@
+# Core (paper method). torch is imported by the frozen module amortclone/arborescence.py;
+# a CPU-only build is sufficient:  pip install torch --index-url https://download.pytorch.org/whl/cpu
+numpy>=1.24
+scipy>=1.10
+torch>=2.0
+networkx>=3.0
+scikit-learn>=1.2
+matplotlib>=3.7
+pandas>=1.5
+# Real-data conversion and clone-table comparison (reads the .rds files of Miles et al. 2020)
+rdata>=0.9
+# Tests
+pytest>=7.4

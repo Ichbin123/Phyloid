@@ -1,0 +1,15 @@
+{
+  "n": 4,
+  "m": 80,
+  "calibration_cases": 20,
+  "test_cases": 50,
+  "alpha": 0.10,
+  "alpha_obs": 0.01,
+  "beta_obs": 0.10,
+  "missing": 0.05,
+  "environment": "isa",
+  "models": ["isa", "dollo1", "parallel1"],
+  "score_mode_smoke": "isa_fast",
+  "score_mode_paper": "robust",
+  "seed": 20260903
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "case_id": "test_0",
+    "candidates": [
+      {"parent": [2, 2], "score": 10.0},
+      {"parent": [2, 0], "score": 8.0},
+      {"parent": [1, 2], "score": 7.0}
+    ]
+  }
+]

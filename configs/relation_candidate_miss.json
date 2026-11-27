@@ -1,0 +1,12 @@
+{
+  "n": 4,
+  "m": 80,
+  "calibration_cases": 25,
+  "test_cases": 50,
+  "alpha": 0.10,
+  "top_k": [5, 10, 20, 50, 125],
+  "candidate_selection": "top-k by fixed data score; no truth is used",
+  "score_mode_smoke": "isa_fast",
+  "score_mode_paper": "robust",
+  "seed": 20260903
+}

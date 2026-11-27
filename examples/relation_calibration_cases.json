@@ -1,0 +1,38 @@
+[
+  {
+    "case_id": "cal_0",
+    "true_parent": [2, 2],
+    "candidates": [
+      {"parent": [2, 2], "score": 10.0},
+      {"parent": [2, 0], "score": 9.0},
+      {"parent": [1, 2], "score": 8.0}
+    ]
+  },
+  {
+    "case_id": "cal_1",
+    "true_parent": [2, 0],
+    "candidates": [
+      {"parent": [2, 0], "score": 10.0},
+      {"parent": [2, 2], "score": 8.0},
+      {"parent": [1, 2], "score": 7.0}
+    ]
+  },
+  {
+    "case_id": "cal_2",
+    "true_parent": [1, 2],
+    "candidates": [
+      {"parent": [1, 2], "score": 10.0},
+      {"parent": [2, 2], "score": 8.0},
+      {"parent": [2, 0], "score": 7.0}
+    ]
+  },
+  {
+    "case_id": "cal_3",
+    "true_parent": [2, 2],
+    "candidates": [
+      {"parent": [2, 2], "score": 9.0},
+      {"parent": [2, 0], "score": 8.5},
+      {"parent": [1, 2], "score": 8.0}
+    ]
+  }
+]
