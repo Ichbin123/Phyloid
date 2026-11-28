@@ -148,9 +148,9 @@ The following are results reported in the revised manuscript, not independently 
 
 | Evaluation | Setting | Empirical FWER in calibration environment | Resolved relations |
 | :--- | :--- | :---: | :---: |
-| Confirmatory simulation | 4 mutations · 125 trees | 0.0994–0.1015¹ | **72.6%**² |
-| Confirmatory simulation | 5 mutations · 1,296 trees | 0.0994–0.1015¹ | **83.5%**² |
-| Search-based extension | 8 mutations · SCITE-derived pools | 0.098–0.101 | **80.2%**² |
+| Confirmatory simulation | 4 mutations · 125 trees | 0.0994–0.1015¹ | 72.6%² |
+| Confirmatory simulation | 5 mutations · 1,296 trees | 0.0994–0.1015¹ | 83.5%² |
+| Search-based extension | 8 mutations · SCITE-derived pools | 0.098–0.101 | 80.2%² |
 | Search-based extension | 12 mutations · SCITE-derived pools | 0.096–0.100 | Varies with pool size³ |
 
 <sub>¹ Joint range over both exhaustive panel sizes and evaluated pool sizes. ² Full evaluated pool. ³ At 12 mutations, ancestral recall fell as pools widened; see Section 3.6. Search-based extensions were post hoc, unlike the frozen confirmatory simulations.</sub>
@@ -246,7 +246,6 @@ PhyloID/
 ├── configs/               # Small experiment configurations
 ├── assets/                # README project mark
 ├── .github/workflows/     # Core CI validation (no patient data or full caches)
-├── protocol/              # Frozen protocol and source hashes
 ├── examples/              # Synthetic scored-tree inputs
 ├── tests/                 # Paper-focused unit and integration tests
 ├── data/README.md         # Data provenance and preparation
@@ -278,21 +277,6 @@ See the [data preparation guide](data/README.md) for the required source paths a
 PhyloID is intended for methodological research. The current manuscript models at most one mutation loss or recurrent gain per case; copy-number changes are not simulated. Calibration can be affected by unmodeled locus-specific noise, event-rate shift and candidate-pool composition. Split-sample checks cannot detect errors shared by both subsets. Search-based calibration controls relation-level risk under the stated assumptions, but does not eliminate identifiability limitations.
 
 The software is not a validated clinical decision-making tool.
-
-## Citation
-
-If you use PhyloID in your research, please cite the accompanying manuscript:
-
-```bibtex
-@unpublished{xu_phyloid,
-  author = {Xu, Jili},
-  title  = {Familywise Error Control for Mutation Order in Single-Cell
-            Tumor Phylogenies, with Application to Myeloid Malignancies},
-  note   = {Manuscript}
-}
-```
-
-GitHub-compatible software citation metadata is provided in [CITATION.cff](CITATION.cff). Confirm the author and publication metadata and choose an appropriate software license before public release; no license has been assigned to this snapshot. The repository is not prepared for anonymous review; remove author-identifying metadata if needed for a double-blind submission.
 
 ## Acknowledgements
 
