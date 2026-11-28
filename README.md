@@ -126,7 +126,7 @@ where the inner maximum is over defined margins. For $N$ exchangeable calibratio
 
 $$
 S_{ij}=\begin{cases}
-\operatorname{sign}(M_{ij}) & |M_{ij}|>q,\\
+\mathrm{sign}(M_{ij}) & |M_{ij}|>q,\\
 0 & \text{otherwise}.
 \end{cases}
 $$
